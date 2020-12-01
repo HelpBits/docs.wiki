@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/HelpBits/docs/main/media/wiki/branding/hb-logo.png" HelpBits logo width="100" height="100" />
+<img src="https://raw.githubusercontent.com/HelpBits/docs/main/media/wiki/branding/hb-logo.png" HelpBits logo width="80" height="80" />
