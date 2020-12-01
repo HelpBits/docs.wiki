@@ -1,4 +1,4 @@
-![TuristeApp header](https://raw.githubusercontent.com/HelpBits/docs/main/media/wiki/branding/header.png)
+![TuristeApp header](https://raw.githubusercontent.com/HelpBits/docs/main/media/wiki/branding/hb-header.png)
 
 Bienvenidos y bienvenidas al sitio de documentación de TuristeApp. Acá encontrarán toda la información relacionada con el desarrollo y mantenimiento del App, así como las guías de usuario.
 
