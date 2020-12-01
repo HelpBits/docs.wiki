@@ -1,5 +1,5 @@
 ### Wiki Menu
-[**Home**](https://github.com/HelpBits/docs/wiki)
+[**Inicio**](https://github.com/HelpBits/docs/wiki/Inicio)
 
-[**Getting Started**](https://github.com/HelpBits/docs/wiki/Getting-Started)
-- [Overview](https://github.com/HelpBits/docs/wiki/Overview)
+[**Guía rápida**](https://github.com/HelpBits/docs/wiki/Gu%C3%ADa-r%C3%A1pida)
+- [Descripción](https://github.com/HelpBits/docs/wiki/Descripci%C3%B3n)
