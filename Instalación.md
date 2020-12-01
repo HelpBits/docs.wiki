@@ -1,1 +1,2 @@
-![PlayStore icon](https://raw.githubusercontent.com/steverichey/google-play-badge-svg/master/img/es_get.svg)
+<img src="https://www.logo.wine/a/logo/Google_Play/Google_Play-Badge-Logo.wine.svg" HelpBits logo width="300" height="300" />
+<img src="https://www.logo.wine/a/logo/App_Store_(iOS)/App_Store_(iOS)-Badge-Logo.wine.svg" HelpBits logo width="300" height="300" />
