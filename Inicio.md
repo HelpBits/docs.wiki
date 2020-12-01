@@ -5,10 +5,10 @@ Bienvenidos y bienvenidas al sitio de documentación de TuristeApp. Acá encontr
 Este producto ha sido desarrollado por el equipo de devs HelpBits, en el contexto de la competencia Programathon 2020.
 
 Información de contacto de los desarrolladores se incluye a continuación:
-* Carlos Delgado
-* Gerald Vindas
-* Geovanny Cordero
-* Juan Campos
+* [Carlos Delgado](https://github.com/carlos401)
+* [Gerald Vindas](https://github.com/geraldvindas)
+* [Geovanny Cordero](https://github.com/geovannycordero)
+* [Juan Campos](https://github.com/jcamposobando)
 
 `TuristeApp versión 1.0`
 `01/12/2020`
