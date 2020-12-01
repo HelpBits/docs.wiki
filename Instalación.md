@@ -1,1 +1,1 @@
-App will be available in AppStore and Google PlayStore.
+![PlayStore icon](https://raw.githubusercontent.com/steverichey/google-play-badge-svg/master/img/es_get.svg)
