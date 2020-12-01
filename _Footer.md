@@ -1,1 +1,1 @@
-![HelpBits logo](https://raw.githubusercontent.com/HelpBits/docs/main/media/wiki/branding/hb-logo.png =50x50)
+<img src="https://raw.githubusercontent.com/HelpBits/docs/main/media/wiki/branding/hb-logo.png" HelpBits logo width="100" height="100" />
