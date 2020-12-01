@@ -1,0 +1,1 @@
+App will be available in AppStore and Google PlayStore.
