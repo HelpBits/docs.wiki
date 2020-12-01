@@ -9,8 +9,3 @@ Información de contacto de los desarrolladores se incluye a continuación:
 * [Gerald Vindas](https://github.com/geraldvindas)
 * [Geovanny Cordero](https://github.com/geovannycordero)
 * [Juan Campos](https://github.com/jcamposobando)
-
-`TuristeApp versión 1.0`
-`01/12/2020`
-
-Todos los derechos reservados.
