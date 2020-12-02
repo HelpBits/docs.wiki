@@ -1,5 +1,5 @@
 ### Wiki Menu
-[**Inicio**](https://github.com/HelpBits/docs/wiki/Inicio)
+[**Inicio**](https://github.com/HelpBits/docs/wiki)
 
 [**Estado actual**](https://github.com/HelpBits/docs/wiki/Estado-de-la-aplicaci%C3%B3n)
 
