@@ -10,7 +10,7 @@ Costa Rica es un país hermoso, con gran cantidad de bellezas naturales y destin
 ### Una solución real en medio de la pandemia por COVID-19
 El sector turismo ha sido uno de los más afectados por las medidas sanitarias restrictivas que el gobierno se ha visto obligado a tomar para enfrentar la pandemia ocasionada por COVID-19. Esto ha ocacionado una situación sumamente difícil para las personas que dependen de este sector, y en especial para todos aquellos negocios que no tienen acceso a muchos recursos para promocionarse con los turistas nacionales.
 
-Es así como nace TuristeApp. Una aplicación móvil que, de una forma creativa, viene a visibilizar todos los puntos turísticos que existen en nuestro país. Incluyendo a todos los negocios, sin importar si tienen recursos o no. 
+Es así como nace TuristeApp. Una aplicación móvil que, de una forma creativa, viene a visibilizar todos los puntos turísticos que existen en nuestro país. Incluyendo a todos los negocios, sin importar si tienen recursos o no, retamos a todos y todas aquellas turistas costarricenses a que completen cada uno de los retos que les proponemos, y al mismo tiempo, se conviertan en creadores de contenido para lograr nuestro objetivo: dinamizar la economía de Costa Rica.
 
 ### ¡Somos el equipo HelpBits!
 Este producto ha sido desarrollado por el equipo de programadores [HelpBits](https://github.com/HelpBits), en el contexto de la competencia [Programathon 2020](https://programathon.cr/). 
