@@ -1,0 +1,1 @@
+Explain details about the architecture
