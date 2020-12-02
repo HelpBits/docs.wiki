@@ -1,4 +1,4 @@
-Descarga el app desde la tienda habilitada para su dispositivo:
+Descargue el app desde la tienda habilitada para su dispositivo:
 - Para sistema operativo **Android**
 <img src="https://www.logo.wine/a/logo/Google_Play/Google_Play-Badge-Logo.wine.svg" HelpBits logo width="300" height="200" />
 
