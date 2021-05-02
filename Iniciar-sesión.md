@@ -10,4 +10,4 @@
 ***
 
 # ¿Aún no tiene una cuenta? 
-Aprenda [cómo crear una cuenta en la aplicación](home).
+Aprenda [cómo registrarse en la aplicación](home).
