@@ -7,5 +7,7 @@
 - [Instalación](https://github.com/HelpBits/docs/wiki/Instalaci%C3%B3n)
 - [Registrarse en la aplicación](https://github.com/HelpBits/docs/wiki/Registrarse-en-la-aplicaci%C3%B3n)
 - [Iniciar sesión](https://github.com/HelpBits/docs/wiki/Iniciar-sesi%C3%B3n)
+- [Ver la información de un punto turístico](https://github.com/HelpBits/docs/wiki/Ver-la-informaci%C3%B3n-de-un-punto-tur%C3%ADstico)
+
 
 [**Arquitectura**](https://github.com/HelpBits/docs/wiki/Arquitectura)
