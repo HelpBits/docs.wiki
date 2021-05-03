@@ -12,5 +12,8 @@
    - [Registrar la visita a un punto turístico](https://github.com/HelpBits/docs/wiki/Registrar-la-visita-a-un-punto-tur%C3%ADstico)
    - [Ver las publicaciones sobre un punto turístico](https://github.com/HelpBits/docs/wiki/Ver-las-publicaciones-sobre-un-punto-tur%C3%ADstico)
 - [Participar de un reto turístico](https://github.com/HelpBits/docs/wiki/Participar-de-un-reto-tur%C3%ADstico)
+- Agregar un nuevo punto turístico
+- Ver mi información de usuario
+- Obtener ayuda de la aplicación
 
 [**Arquitectura**](https://github.com/HelpBits/docs/wiki/Arquitectura)
