@@ -9,5 +9,7 @@
 - [Iniciar sesión](https://github.com/HelpBits/docs/wiki/Iniciar-sesi%C3%B3n)
 - [Ver la información de un punto turístico](https://github.com/HelpBits/docs/wiki/Ver-la-informaci%C3%B3n-de-un-punto-tur%C3%ADstico)
 - [Registrar la visita a un punto turístico](https://github.com/HelpBits/docs/wiki/Registrar-la-visita-a-un-punto-tur%C3%ADstico)
+- [Eliminar una visita previa a un punto turístico](https://github.com/HelpBits/docs/wiki/Eliminar-una-visita-previa-a-un-punto-tur%C3%ADstico)
+
 
 [**Arquitectura**](https://github.com/HelpBits/docs/wiki/Arquitectura)
