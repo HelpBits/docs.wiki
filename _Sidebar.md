@@ -3,13 +3,14 @@
 
 [**Estado actual**](https://github.com/HelpBits/docs/wiki/Estado-de-la-aplicaci%C3%B3n)
 
-[**Guía rápida de usuario**](https://github.com/HelpBits/docs/wiki/Gu%C3%ADa-r%C3%A1pida)
+**Guía rápida de usuario**
 - [Instalación](https://github.com/HelpBits/docs/wiki/Instalaci%C3%B3n)
 - [Registrarse en la aplicación](https://github.com/HelpBits/docs/wiki/Registrarse-en-la-aplicaci%C3%B3n)
 - [Iniciar sesión](https://github.com/HelpBits/docs/wiki/Iniciar-sesi%C3%B3n)
-- [Ver la información de un punto turístico](https://github.com/HelpBits/docs/wiki/Ver-la-informaci%C3%B3n-de-un-punto-tur%C3%ADstico)
-- [Registrar la visita a un punto turístico](https://github.com/HelpBits/docs/wiki/Registrar-la-visita-a-un-punto-tur%C3%ADstico)
-- [Ver las publicaciones sobre un punto turístico](https://github.com/HelpBits/docs/wiki/Ver-las-publicaciones-sobre-un-punto-tur%C3%ADstico)
-
+- Sobre puntos turísticos
+   - [Ver la información de un punto turístico](https://github.com/HelpBits/docs/wiki/Ver-la-informaci%C3%B3n-de-un-punto-tur%C3%ADstico)
+   - [Registrar la visita a un punto turístico](https://github.com/HelpBits/docs/wiki/Registrar-la-visita-a-un-punto-tur%C3%ADstico)
+   - [Ver las publicaciones sobre un punto turístico](https://github.com/HelpBits/docs/wiki/Ver-las-publicaciones-sobre-un-punto-tur%C3%ADstico)
+- Sobre retos
 
 [**Arquitectura**](https://github.com/HelpBits/docs/wiki/Arquitectura)
