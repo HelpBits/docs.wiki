@@ -3,3 +3,5 @@
 
 2. Recibirá un mensaje de confirmación en pantalla cuando la visita sea registrada con éxito.
 <img src="https://github.com/HelpBits/docs/blob/main/media/wiki/screens/checkin.png" width="450"/>
+
+3. Presione **_OK_** para continuar utilizando la aplicación.
